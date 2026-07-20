@@ -1,0 +1,31 @@
+# Core LangChain stack
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-ollama>=0.2.0
+langchain-chroma>=0.1.4
+langgraph>=0.2.0
+
+# Vector store
+chromadb>=0.5.0
+pysqlite3-binary>=0.5.0; sys_platform != "win32"
+
+# UI
+streamlit>=1.36.0
+
+# Config / env
+python-dotenv>=1.0.1
+pydantic-settings>=2.4.0
+
+# Tokenization
+tiktoken>=0.7.0
+
+# Document loaders
+pandas>=2.2.0
+pypdf>=4.3.0
+beautifulsoup4>=4.12.0
+requests>=2.32.0
+
+# CLI ergonomics
+tqdm>=4.66.0
