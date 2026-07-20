@@ -1,6 +1,6 @@
 # llm-rag-chatbot
 
-A Retrieval-Augmented Generation (RAG) chatbot built with Streamlit, LangGraph, and GPT-4. Users can upload documents or point to knowledge sources and have the chatbot answer questions related to the healthcare data.
+A Retrieval-Augmented Generation (RAG) chatbot built with Streamlit, LangGraph, and Ollama. Users can upload documents or point to knowledge sources and have the chatbot answer questions related to the healthcare data.
 
 Future developments include creating a personalized Large Language Model (LLM) from scratch.
 
@@ -41,24 +41,20 @@ Future developments include creating a personalized Large Language Model (LLM) f
 2. **Create & activate a virtualenv**
     ```bash
     python3 -m venv .venv
-    source .venv/bin/activate   # macOS/Linux
-    .venv\Scripts\activate      # Windows
+    source .venv/bin/activate       # macOS/Linux
+    source .venv/bin/activate.fish  # WSL with fish
+    .venv\Scripts\activate          # Windows
     ```
 
 3. **Install depedencies**
     ```bash
-    pip install -r requirements.txt
+    pip install -r agent/requirements.txt
     ```
 
 4. **Set up environment variables**
 
     Create a `.env` in the project root:
     ```
-    AZURE_OPENAI_API_KEY=...
-    AZURE_OPENAI_DEPLOYMENT_NAME=...
-    AZURE_ENDPOINT=...
-    AZURE_OPENAI_VERSION=...
-
     TAVILY_API_KEY=...
     ```
 
@@ -66,5 +62,5 @@ Future developments include creating a personalized Large Language Model (LLM) f
 ## Usage
 
 ```bash
-streamlit run app.py
+streamlit run agent/app.py
 ```
