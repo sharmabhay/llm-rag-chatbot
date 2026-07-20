@@ -53,8 +53,9 @@ Future developments include creating a personalized Large Language Model (LLM) f
 
 4. **Set up environment variables**
 
-    Create a `.env` in the project root:
+    Create a `agent/.env` with the following additional keys using `agent/.env.template` (optional):
     ```
+    PINECONE_API_KEY=...
     TAVILY_API_KEY=...
     ```
 
