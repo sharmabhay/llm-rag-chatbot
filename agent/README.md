@@ -20,7 +20,8 @@ agent/
 │   ├── ingestion.py          # load → summarize → chunk → embed → persist
 │   ├── llm_provider.py       # get_llm() / get_embeddings() (Ollama)
 │   ├── retriever.py          # Chroma + parent-doc retriever
-│   └── summary_generator.py  # LLM-driven per-doc/table summaries
+│   ├── summary_generator.py  # LLM-driven per-doc/table summaries
+│   └── tools.py              # TBD for future enhancements
 └── scripts/
     └── ingest.py             # CLI entry point for ingestion
 ```
