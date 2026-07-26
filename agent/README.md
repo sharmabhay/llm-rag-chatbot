@@ -33,7 +33,7 @@ Run all commands from the **repository root** (`llm-rag-chatbot/`).
 # 1. Create and activate a virtualenv
 python -m venv .venv
 source .venv/bin/activate         # macOS / Linux
-source .venv/bin/activate.fish  # WSL with fish
+source .venv/bin/activate.fish    # WSL with fish
 # .venv\Scripts\activate          # Windows
 
 # 2. Install dependencies
@@ -50,8 +50,7 @@ ollama pull nomic-embed-text
 
 # 5. Build the knowledge base (uses everything under data/)
 python -m agent.scripts.ingest --all
-# Output disk space usage, number of chunks, and chunk sizes (optional)
-python -m agent.src.check_chunks
+python -m agent.src.check_chunks # (optional)
 
 # 6. Launch the Streamlit UI
 streamlit run agent/app.py
