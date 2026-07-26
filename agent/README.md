@@ -50,6 +50,8 @@ ollama pull nomic-embed-text
 
 # 5. Build the knowledge base (uses everything under data/)
 python -m agent.scripts.ingest --all
+# Output disk space usage, number of chunks, and chunk sizes (optional)
+python -m agent.src.check_chunks
 
 # 6. Launch the Streamlit UI
 streamlit run agent/app.py
