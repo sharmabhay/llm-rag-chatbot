@@ -15,6 +15,7 @@ agent/
 ├── src/
 │   ├── config/settings.py    # Pydantic settings loaded from .env
 │   ├── chain.py              # LCEL RAG chain + system prompt
+|   ├── check_chunks.py       # Disk space usage + chunk sizes
 │   ├── hierarchical_chunker.py
 │   ├── ingestion.py          # load → summarize → chunk → embed → persist
 │   ├── llm_provider.py       # get_llm() / get_embeddings() (Ollama)
@@ -30,7 +31,7 @@ Run all commands from the **repository root** (`llm-rag-chatbot/`).
 
 ```bash
 # 1. Create and activate a virtualenv
-python3 -m venv .venv
+python -m venv .venv
 source .venv/bin/activate         # macOS / Linux
 source .venv/bin/activate.fish  # WSL with fish
 # .venv\Scripts\activate          # Windows

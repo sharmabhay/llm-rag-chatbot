@@ -40,7 +40,7 @@ Future developments include creating a personalized Large Language Model (LLM) f
 
 2. **Create & activate a virtualenv**
     ```bash
-    python3 -m venv .venv
+    python -m venv .venv
     source .venv/bin/activate       # macOS/Linux
     source .venv/bin/activate.fish  # WSL with fish
     .venv\Scripts\activate          # Windows
